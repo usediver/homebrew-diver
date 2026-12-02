@@ -1,8 +1,8 @@
 # Written by Diver's release workflow on every release — an edit here is
 # overwritten by the next one.
 cask "diver" do
-  version "1.0.1,547"
-  sha256 "a45b581e376c825cfeeaa198519597f570627a9ee1e06c918aed3c2ecfb52c5d"
+  version "1.0.1,553"
+  sha256 "9d82e3249619c3f9fe3ef25facff3a19ce5ddb60ac91c49eff726c13a0b0c2dd"
 
   url "https://github.com/usediver/homebrew-diver/releases/download/v#{version.csv.first}-#{version.csv.second}/Diver-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Diver"
