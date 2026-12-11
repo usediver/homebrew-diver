@@ -6,8 +6,8 @@ $appDir = Join-Path $toolsDir 'Diver'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $appDir
-  url64bit       = 'https://github.com/usediver/homebrew-diver/releases/download/v1.0.1-576/Diver-1.0.1-576-windows-x64.zip'
-  checksum64     = 'ef7cf7743e442f0025df6b94e271c06f09abcf8761bb901eabc854818ece6237'
+  url64bit       = 'https://github.com/usediver/homebrew-diver/releases/download/v1.0.1-581/Diver-1.0.1-581-windows-x64.zip'
+  checksum64     = '91faeccf3b4eb7d3c79dab6edbf6f86edf6b7fc1639663c9e83c3d5f7529885a'
   checksumType64 = 'sha256'
 }
 Install-ChocolateyZipPackage @packageArgs
